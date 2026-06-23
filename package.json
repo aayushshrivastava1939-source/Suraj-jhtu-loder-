@@ -5,7 +5,7 @@
   "scripts": {
     "start": "node server.js"
   },
-  "dependencies": {
+  "dependencies": {ejs
     "express": "^5.0.0",
     "ejs": "^3.1.10",
     "multer": "^2.0.0",
